@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mati Motors</title>
+  <meta name="description" content="Mati Motors imports and sells cars in Addis Ababa. Scroll to build a Range Rover, from the first wheel to the lights coming on.">
+  <meta name="theme-color" content="#070b0e">
+  <link rel="icon" href="/icon.png">
+</head>
+<body>
+  <canvas id="stage" aria-hidden="true"></canvas>
+  <div id="loader" role="status"><img src="/logo-white.png" alt="Mati Motors" width="569" height="512"><span><i></i></span></div>
+
+  <header>
+    <a class="mark" href="#wheel"><img class="day" src="/logo.png" alt="Mati Motors" width="569" height="512"><img class="dark" src="/logo-white.png" alt="" width="569" height="508"></a>
+    <div id="lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="om" lang="om" aria-label="Afaan Oromoo">OM</button><button type="button" data-lang="am" lang="am" aria-label="አማርኛ">አማ</button></div>
+    <a class="skip" href="#finish" data-t="skip">Skip to the finished car</a>
+  </header>
+
+  <main>
+    <section data-stage id="wheel" class="hero"><div><h1 data-t="hero">Every car starts with a wheel.</h1><p data-t="heroP">Mati Motors imports and sells cars in Addis Ababa. Scroll to build one.</p></div></section>
+    <section data-stage id="wheels"><div><h2 data-t="wheels">Four wheels</h2><p data-t="wheelsP">Deep tyres on alloy rims, with drilled discs and gold calipers tucked inside.</p></div></section>
+    <section data-stage id="ends" class="end"><div><h2 data-t="ends">Front and rear</h2><p data-t="endsP">The suspension arrives first, with a coilover at every corner. Then the nose and tail close in around it.</p></div></section>
+    <section data-stage id="engine"><div><h2 data-t="engine">The engine</h2><p data-t="engineP">It drops in from above, ahead of the cabin, with the gearbox bolted to its back.</p></div></section>
+    <section data-stage id="chassis" class="end"><div><h2 data-t="chassis">The frame</h2><p data-t="chassisP">Two long rails run from nose to tail and carry everything above them.</p></div></section>
+    <section data-stage id="cabin"><div><h2 data-t="cabin">The cabin</h2><p data-t="cabinP">Two seats in front, a bench behind, and a driver who sits high enough to see over traffic.</p></div></section>
+    <section data-stage id="body" class="end"><div><h2 data-t="body">The body</h2><p data-t="bodyP">Fenders, four doors, bonnet, tailgate and roof. Every lower panel is cut from one surface, so the light runs straight across the joins.</p></div></section>
+    <section data-stage id="glass"><div><h2 data-t="glass">The glass</h2><p data-t="glassP">Windscreen, side windows and rear screen go in last.</p></div></section>
+    <section data-stage id="lights" class="mid"><div><h2 data-t="lights">Lights on.</h2></div></section>
+    <section data-stage id="finish" class="finish"><div>
+      <h2 data-t="finish">Make it yours</h2>
+      <div id="turntable" tabindex="0" role="group" aria-label="Car turntable. Drag, or use the left and right arrow keys, to turn the car."></div>
+      <div class="controls">
+        <div class="paint"><span id="paint-name" aria-live="polite">Signal red</span><div id="paints" role="group" aria-label="Paint colour"></div></div>
+        <div class="acts"><button type="button" id="apart" aria-pressed="false">Take it apart</button><button type="button" id="lamps" aria-pressed="true">Lights off</button><button type="button" id="share">Share</button></div>
+      </div>
+    </div></section>
+  </main>
+
+  <nav id="index" aria-label="Build steps">
+    <a href="#wheels" data-to="1" data-t="nWheels">Wheels</a><a href="#ends" data-to="2" data-t="nEnds">Front and rear</a><a href="#engine" data-to="3" data-t="nEngine">Engine</a><a href="#chassis" data-to="4" data-t="nChassis">Frame</a><a href="#cabin" data-to="5" data-t="nCabin">Cabin</a><a href="#body" data-to="6" data-t="nBody">Body</a><a href="#glass" data-to="7" data-t="nGlass">Glass</a>
+  </nav>
+
+  <footer data-stage id="contact-us">
+    <div class="pitch">
+      <h2 data-t="slogan">Your next car, imported and ready to drive.</h2>
+      <p data-t="trade">Car sales and import</p>
+    </div>
+    <div class="reach">
+      <div><span data-t="visit">Visit</span><p data-t="place">Addis Ababa, Ethiopia</p></div>
+      <div><span data-t="write">Contact</span><nav id="contact" aria-label="Contact" hidden></nav></div>
+      <img src="/logo-white.png" alt="Mati Motors" width="569" height="508" loading="lazy">
+    </div>
+    <div class="legal">
+      <span>© 2026 MATI Trading PLC</span>
+      <a href="https://matibusinessgroup.com/en/clusters/motors">MATI Business Group</a>
+      <span class="note" data-t="note">The car shown is an illustration. Range Rover is a trademark of its maker, who is not affiliated with this site.</span>
+      <a href="#wheel" data-t="again">Build it again</a>
+    </div>
+  </footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
